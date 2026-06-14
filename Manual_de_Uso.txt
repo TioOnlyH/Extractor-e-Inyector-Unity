@@ -1,0 +1,51 @@
+====================================================
+      UNITY TRANSLATION TOOLKIT - MANUAL DE USO
+====================================================
+
+Esta carpeta contiene herramientas generales para traducir cualquier juego creado en Unity.
+
+Las herramientas trabajan automaticamente con dos carpetas clave:
+1. "Input" (Entrada): Aqui es donde pones los archivos originales del juego.
+2. "Output" (Salida): Aqui es donde apareceran tus archivos de texto listos para traducir.
+
+===========================================
+PASO 1: EXTRAER TEXTOS
+===========================================
+1. Copia todos los archivos de la carpeta "NombreDelJuego_Data" del juego original, y pegalos dentro de la carpeta "Input" de este Toolkit. 
+   (Principalmente los archivos .assets, levelX, sharedassetsX, y la carpeta Managed que contiene Assembly-CSharp.dll).
+2. Haz doble clic en el archivo "1_Extraer_Todo.bat".
+3. Espera a que termine. El sistema leera todo y generara dos archivos en la carpeta "Output":
+   - Assets_Traduccion.json (Textos de la interfaz grafica).
+   - DLL_Traduccion.json (Dialogos y logica del codigo).
+
+===========================================
+PASO 2: TRADUCIR
+===========================================
+1. Abre los archivos generados en la carpeta "Output" usando un editor de texto (como Bloc de Notas o VSCode).
+2. Añade tu traduccion en español al lado del texto japones original y guarda los archivos.
+
+===========================================
+PASO 3: INYECTAR TEXTOS
+===========================================
+1. Asegurate de que los archivos originales del juego sigan en la carpeta "Input".
+2. Haz doble clic en "2_Inyectar_Todo.bat".
+3. El sistema tomara tus traducciones de la carpeta "Output" y las escribira directamente en los archivos de la carpeta "Input".
+
+===========================================
+PASO FINAL
+===========================================
+Copia los archivos parcheados de la carpeta "Input" y pegalos de vuelta en la carpeta original del juego, reemplazando los originales.
+
+¡Disfruta traduciendo juegos Unity de forma rapida, organizada y nativa!
+
+===========================================
+MENSAJE DEL AUTOR
+===========================================
+Hola, yo soy OnlyH. Si están viendo esto, es porque les interesa la traducción, y eso es bueno. Espero que el programa los ayude y que puedan traducir sin riesgo de que te roben la cuenta de Steam, o que te gasten el dinero de la tarjeta en Discord Nitro xD. 
+
+Este programa es sin ánimo de lucro, así que si alguien se los vendió, repórtenlo. Además, aunque este programa funcione, tengan cuidado de dónde lo descargan porque posiblemente lo habrán modificado. 
+
+Como OnlyH, me responsabilizo si el problema se creó y la descarga fue en mis redes, o en el GitHub oficial: 
+https://github.com/TioOnlyH/Extractor-e-Inyector-de-archivos-Unity
+
+Si no es este el caso, entonces la responsabilidad recae en el que lo distribuyó, siempre estén atentos... Con esto dicho, ¡suerte con la traducción :D!
